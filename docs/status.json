@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-04T19:04:34.954Z",
+  "atualizado": "2026-12-05T01:48:22.925Z",
   "todosNoAr": true,
   "sites": [
     {
@@ -7,15 +7,10 @@
       "url": "https://horda-infinita.netlify.app/",
       "up": true,
       "code": 200,
-      "ms": 383,
+      "ms": 475,
       "slow": false,
-      "uptime": 51.2,
+      "uptime": 51.8,
       "historico": [
-        {
-          "t": "2026-10-19T01:19:22.795Z",
-          "up": false,
-          "ms": 513
-        },
         {
           "t": "2026-10-19T07:47:43.265Z",
           "up": false,
@@ -850,6 +845,11 @@
           "t": "2026-12-04T19:04:34.954Z",
           "up": true,
           "ms": 383
+        },
+        {
+          "t": "2026-12-05T01:48:22.925Z",
+          "up": true,
+          "ms": 475
         }
       ]
     },
@@ -858,15 +858,10 @@
       "url": "https://horda-infinita.netlify.app/baixar.html",
       "up": true,
       "code": 200,
-      "ms": 136,
+      "ms": 151,
       "slow": false,
-      "uptime": 51.2,
+      "uptime": 51.8,
       "historico": [
-        {
-          "t": "2026-10-19T01:19:22.795Z",
-          "up": false,
-          "ms": 29
-        },
         {
           "t": "2026-10-19T07:47:43.265Z",
           "up": false,
@@ -1701,6 +1696,11 @@
           "t": "2026-12-04T19:04:34.954Z",
           "up": true,
           "ms": 136
+        },
+        {
+          "t": "2026-12-05T01:48:22.925Z",
+          "up": true,
+          "ms": 151
         }
       ]
     },
@@ -1709,15 +1709,10 @@
       "url": "https://github.com/srlorenzos/horda-infinita",
       "up": true,
       "code": 200,
-      "ms": 572,
+      "ms": 516,
       "slow": false,
       "uptime": 100,
       "historico": [
-        {
-          "t": "2026-10-19T01:19:22.795Z",
-          "up": true,
-          "ms": 475
-        },
         {
           "t": "2026-10-19T07:47:43.265Z",
           "up": true,
@@ -2552,6 +2547,11 @@
           "t": "2026-12-04T19:04:34.954Z",
           "up": true,
           "ms": 572
+        },
+        {
+          "t": "2026-12-05T01:48:22.925Z",
+          "up": true,
+          "ms": 516
         }
       ]
     },
@@ -2564,11 +2564,6 @@
       "slow": false,
       "uptime": 100,
       "historico": [
-        {
-          "t": "2026-10-19T01:19:22.795Z",
-          "up": true,
-          "ms": 19
-        },
         {
           "t": "2026-10-19T07:47:43.265Z",
           "up": true,
@@ -3401,6 +3396,11 @@
         },
         {
           "t": "2026-12-04T19:04:34.954Z",
+          "up": true,
+          "ms": 13
+        },
+        {
+          "t": "2026-12-05T01:48:22.925Z",
           "up": true,
           "ms": 13
         }
