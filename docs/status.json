@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-08T20:29:11.502Z",
+  "atualizado": "2026-12-09T05:48:30.748Z",
   "todosNoAr": true,
   "sites": [
     {
@@ -7,15 +7,10 @@
       "url": "https://horda-infinita.netlify.app/",
       "up": true,
       "code": 200,
-      "ms": 566,
+      "ms": 393,
       "slow": false,
-      "uptime": 57.7,
+      "uptime": 58.3,
       "historico": [
-        {
-          "t": "2026-10-21T10:10:31.872Z",
-          "up": false,
-          "ms": 386
-        },
         {
           "t": "2026-10-21T15:16:19.458Z",
           "up": false,
@@ -850,6 +845,11 @@
           "t": "2026-12-08T20:29:11.502Z",
           "up": true,
           "ms": 566
+        },
+        {
+          "t": "2026-12-09T05:48:30.748Z",
+          "up": true,
+          "ms": 393
         }
       ]
     },
@@ -858,15 +858,10 @@
       "url": "https://horda-infinita.netlify.app/baixar.html",
       "up": true,
       "code": 200,
-      "ms": 277,
+      "ms": 252,
       "slow": false,
-      "uptime": 57.7,
+      "uptime": 58.3,
       "historico": [
-        {
-          "t": "2026-10-21T10:10:31.872Z",
-          "up": false,
-          "ms": 78
-        },
         {
           "t": "2026-10-21T15:16:19.458Z",
           "up": false,
@@ -1701,6 +1696,11 @@
           "t": "2026-12-08T20:29:11.502Z",
           "up": true,
           "ms": 277
+        },
+        {
+          "t": "2026-12-09T05:48:30.748Z",
+          "up": true,
+          "ms": 252
         }
       ]
     },
@@ -1709,15 +1709,10 @@
       "url": "https://github.com/srlorenzos/horda-infinita",
       "up": true,
       "code": 200,
-      "ms": 665,
+      "ms": 644,
       "slow": false,
       "uptime": 100,
       "historico": [
-        {
-          "t": "2026-10-21T10:10:31.872Z",
-          "up": true,
-          "ms": 654
-        },
         {
           "t": "2026-10-21T15:16:19.458Z",
           "up": true,
@@ -2552,6 +2547,11 @@
           "t": "2026-12-08T20:29:11.502Z",
           "up": true,
           "ms": 665
+        },
+        {
+          "t": "2026-12-09T05:48:30.748Z",
+          "up": true,
+          "ms": 644
         }
       ]
     },
@@ -2560,15 +2560,10 @@
       "url": "https://github.com/",
       "up": true,
       "code": 200,
-      "ms": 148,
+      "ms": 106,
       "slow": false,
       "uptime": 100,
       "historico": [
-        {
-          "t": "2026-10-21T10:10:31.872Z",
-          "up": true,
-          "ms": 271
-        },
         {
           "t": "2026-10-21T15:16:19.458Z",
           "up": true,
@@ -3403,6 +3398,11 @@
           "t": "2026-12-08T20:29:11.502Z",
           "up": true,
           "ms": 148
+        },
+        {
+          "t": "2026-12-09T05:48:30.748Z",
+          "up": true,
+          "ms": 106
         }
       ]
     }
