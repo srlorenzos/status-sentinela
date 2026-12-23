@@ -4,7 +4,7 @@
   "sites": [
     {
       "nome": "Horda Infinita (jogo)",
-      "url": "https://horda-infinita.netlify.app/",
+      "url": "https://horda.coube.shop/",
       "up": true,
       "code": 200,
       "ms": 432,
@@ -855,7 +855,7 @@
     },
     {
       "nome": "Horda Infinita (downloads)",
-      "url": "https://horda-infinita.netlify.app/baixar.html",
+      "url": "https://horda.coube.shop/baixar.html",
       "up": true,
       "code": 200,
       "ms": 167,
